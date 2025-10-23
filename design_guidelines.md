@@ -1,4 +1,4 @@
-# Campus Problem Reporter - Design Guidelines
+# Campus Connect - Design Guidelines
 
 ## Design Approach
 

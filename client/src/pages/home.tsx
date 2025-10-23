@@ -44,7 +44,7 @@ export default function Home() {
         {/* Hero Content */}
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="font-heading font-bold text-5xl md:text-6xl lg:text-7xl text-white mb-6">
-            Campus Problem Reporter
+            Campus Connect
           </h1>
           <p className="text-xl md:text-2xl text-gray-200 mb-8 font-medium">
             Report Issues. Track Progress. Improve Campus.

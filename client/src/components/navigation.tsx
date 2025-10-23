@@ -24,10 +24,10 @@ export function Navigation() {
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
             <div className="flex items-center justify-center w-10 h-10 rounded-md bg-primary text-primary-foreground font-bold text-lg">
-              CPR
+              CC
             </div>
             <span className="font-heading font-bold text-xl hidden sm:inline">
-              Campus Problem Reporter
+              Campus Connect
             </span>
           </Link>
 
